@@ -1,6 +1,6 @@
 {
   "AUTOMATIC1111/stable-diffusion-webui": {
-    "stars": 165426,
+    "stars": 165425,
     "pushedAt": "2026-03-02T07:00:53Z",
     "archived": false,
     "latestRelease": {
@@ -9,10 +9,10 @@
       "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui/releases/tag/v1.10.1",
       "publishedAt": "2025-02-09T08:00:10Z"
     },
-    "fetchedAt": "2026-12-09T20:00:43.032Z"
+    "fetchedAt": "2026-12-10T21:59:22.442Z"
   },
   "Aider-AI/aider": {
-    "stars": 50411,
+    "stars": 50423,
     "pushedAt": "2026-05-22T14:02:20Z",
     "archived": false,
     "latestRelease": {
@@ -21,17 +21,17 @@
       "url": "https://github.com/Aider-AI/aider/releases/tag/v0.86.0",
       "publishedAt": "2025-08-09T17:42:19Z"
     },
-    "fetchedAt": "2026-12-09T20:00:43.032Z"
+    "fetchedAt": "2026-12-10T21:59:22.442Z"
   },
   "Anil-matcha/AI-Youtube-Shorts-Generator": {
-    "stars": 6756,
+    "stars": 6771,
     "pushedAt": "2026-12-08T07:27:52Z",
     "archived": false,
     "latestRelease": null,
-    "fetchedAt": "2026-12-09T20:00:43.032Z"
+    "fetchedAt": "2026-12-10T21:59:22.442Z"
   },
   "AppFlowy-IO/AppFlowy": {
-    "stars": 80184,
+    "stars": 80240,
     "pushedAt": "2026-12-07T04:06:47Z",
     "archived": false,
     "latestRelease": {
@@ -40,23 +40,23 @@
       "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/tag/0.15.2",
       "publishedAt": "2026-12-07T04:06:47Z"
     },
-    "fetchedAt": "2026-12-09T20:00:43.032Z"
+    "fetchedAt": "2026-12-10T21:59:22.442Z"
   },
   "Comfy-Org/ComfyUI": {
-    "stars": 150660,
-    "pushedAt": "2026-12-09T19:57:41Z",
+    "stars": 150790,
+    "pushedAt": "2026-12-10T21:46:36Z",
     "archived": false,
     "latestRelease": {
-      "tagName": "v0.47.0",
-      "name": "v0.47.0",
-      "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.0",
-      "publishedAt": "2026-12-02T04:46:26Z"
+      "tagName": "v0.48.0",
+      "name": "v0.48.0",
+      "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0",
+      "publishedAt": "2026-12-09T20:37:32Z"
     },
-    "fetchedAt": "2026-12-09T20:00:43.032Z"
+    "fetchedAt": "2026-12-10T21:59:22.442Z"
   },
   "Dokploy/dokploy": {
-    "stars": 38983,
-    "pushedAt": "2026-12-09T16:49:31Z",
+    "stars": 39018,
+    "pushedAt": "2026-12-10T17:30:55Z",
     "archived": false,
     "latestRelease": {
       "tagName": "v0.31.9",
@@ -64,10 +64,10 @@
       "url": "https://github.com/Dokploy/dokploy/releases/tag/v0.31.9",
       "publishedAt": "2026-12-09T16:49:32Z"
     },
-    "fetchedAt": "2026-12-09T20:00:43.032Z"
+    "fetchedAt": "2026-12-10T21:59:22.442Z"
   },
   "ItzCrazyKns/Vane": {
-    "stars": 38473,
+    "stars": 38482,
     "pushedAt": "2026-12-01T18:45:16Z",
     "archived": false,
     "latestRelease": {
@@ -76,17 +76,17 @@
       "url": "https://github.com/ItzCrazyKns/Vane/releases/tag/v1.12.2",
       "publishedAt": "2026-04-10T13:30:52Z"
     },
-    "fetchedAt": "2026-12-09T20:00:43.032Z"
+    "fetchedAt": "2026-12-10T21:59:22.442Z"
   },
   "LibreChat-AI/LibreChat": {
-    "stars": 48030,
-    "pushedAt": "2026-12-09T19:53:11Z",
+    "stars": 48072,
+    "pushedAt": "2026-12-10T21:56:11Z",
     "archived": false,
     "latestRelease": null,
-    "fetchedAt": "2026-12-09T20:00:43.032Z"
+    "fetchedAt": "2026-12-10T21:59:22.442Z"
   },
   "LibreTranslate/LibreTranslate": {
-    "stars": 17950,
+    "stars": 17961,
     "pushedAt": "2026-12-01T07:52:03Z",
     "archived": false,
     "latestRelease": {
@@ -95,18 +95,18 @@
       "url": "https://github.com/LibreTranslate/LibreTranslate/releases/tag/v1.10.0",
       "publishedAt": "2026-11-24T05:10:16Z"
     },
-    "fetchedAt": "2026-12-09T20:00:43.032Z"
+    "fetchedAt": "2026-12-10T21:59:22.442Z"
   },
   "Lightricks/LTX-Video": {
-    "stars": 11647,
+    "stars": 11662,
     "pushedAt": "2026-11-02T19:25:43Z",
     "archived": false,
     "latestRelease": null,
-    "fetchedAt": "2026-12-09T20:00:43.032Z"
+    "fetchedAt": "2026-12-10T21:59:22.442Z"
   },
   "Mintplex-Labs/anything-llm": {
-    "stars": 69038,
-    "pushedAt": "2026-12-09T19:53:31Z",
+    "stars": 69076,
+    "pushedAt": "2026-12-10T19:21:33Z",
     "archived": false,
     "latestRelease": {
       "tagName": "v1.20.0",
@@ -114,23 +114,23 @@
       "url": "https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.20.0",
       "publishedAt": "2026-11-17T20:38:19Z"
     },
-    "fetchedAt": "2026-12-09T20:00:43.032Z"
+    "fetchedAt": "2026-12-10T21:59:22.442Z"
   },
   "OpenHands/OpenHands": {
-    "stars": 95234,
-    "pushedAt": "2026-12-09T19:13:55Z",
+    "stars": 95309,
+    "pushedAt": "2026-12-10T21:31:09Z",
     "archived": false,
     "latestRelease": {
-      "tagName": "v1.51.0",
-      "name": "v1.51.0",
-      "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.51.0",
-      "publishedAt": "2026-12-08T14:47:47Z"
+      "tagName": "v1.52.0",
+      "name": "v1.52.0",
+      "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.52.0",
+      "publishedAt": "2026-12-10T16:00:36Z"
     },
-    "fetchedAt": "2026-12-09T20:00:43.032Z"
+    "fetchedAt": "2026-12-10T21:59:22.442Z"
   },
   "PDFMathTranslate/PDFMathTranslate": {
-    "stars": 38944,
-    "pushedAt": "2026-12-09T18:23:23Z",
+    "stars": 38968,
+    "pushedAt": "2026-12-10T17:45:37Z",
     "archived": false,
     "latestRelease": {
       "tagName": "v1.9.11",
@@ -138,17 +138,17 @@
       "url": "https://github.com/PDFMathTranslate/PDFMathTranslate/releases/tag/v1.9.11",
       "publishedAt": "2025-07-11T08:37:31Z"
     },
-    "fetchedAt": "2026-12-09T20:00:43.032Z"
+    "fetchedAt": "2026-12-10T21:59:22.442Z"
   },
   "RVC-Boss/GPT-SoVITS": {
-    "stars": 164,
+    "stars": 177,
     "pushedAt": "2026-11-11T16:26:18Z",
     "archived": false,
     "latestRelease": null,
-    "fetchedAt": "2026-12-09T20:00:43.032Z"
+    "fetchedAt": "2026-12-10T21:59:22.442Z"
   },
   "SYSTRAN/faster-whisper": {
-    "stars": 27378,
+    "stars": 27411,
     "pushedAt": "2026-11-25T18:03:50Z",
     "archived": false,
     "latestRelease": {
@@ -157,11 +157,11 @@
       "url": "https://github.com/SYSTRAN/faster-whisper/releases/tag/v1.2.1",
       "publishedAt": "2025-10-31T11:34:00Z"
     },
-    "fetchedAt": "2026-12-09T20:00:43.032Z"
+    "fetchedAt": "2026-12-10T21:59:22.442Z"
   },
   "Significant-Gravitas/AutoGPT": {
-    "stars": 188386,
-    "pushedAt": "2026-12-09T19:28:08Z",
+    "stars": 188427,
+    "pushedAt": "2026-12-10T21:50:33Z",
     "archived": false,
     "latestRelease": {
       "tagName": "autogpt-platform-beta-v0.12.3",
@@ -169,11 +169,11 @@
       "url": "https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.3",
       "publishedAt": "2026-12-09T16:08:13Z"
     },
-    "fetchedAt": "2026-12-09T20:00:43.032Z"
+    "fetchedAt": "2026-12-10T21:59:22.442Z"
   },
   "Stirling-Tools/Stirling-PDF": {
-    "stars": 98495,
-    "pushedAt": "2026-12-09T19:58:51Z",
+    "stars": 98577,
+    "pushedAt": "2026-12-10T21:41:28Z",
     "archived": false,
     "latestRelease": {
       "tagName": "v3.5.0",
@@ -181,10 +181,10 @@
       "url": "https://github.com/Stirling-Tools/Stirling-PDF/releases/tag/v3.5.0",
       "publishedAt": "2026-11-22T00:57:23Z"
     },
-    "fetchedAt": "2026-12-09T20:00:43.032Z"
+    "fetchedAt": "2026-12-10T21:59:22.442Z"
   },
   "TabbyML/tabby": {
-    "stars": 33944,
+    "stars": 33945,
     "pushedAt": "2026-06-30T20:38:02Z",
     "archived": true,
     "latestRelease": {
@@ -193,17 +193,17 @@
       "url": "https://github.com/TabbyML/tabby/releases/tag/v0.32.0",
       "publishedAt": "2026-01-25T17:07:44Z"
     },
-    "fetchedAt": "2026-12-09T20:00:43.032Z"
+    "fetchedAt": "2026-12-10T21:59:22.442Z"
   },
   "Wan-Video/Wan2.1": {
-    "stars": 17597,
+    "stars": 17611,
     "pushedAt": "2026-03-05T09:38:07Z",
     "archived": false,
     "latestRelease": null,
-    "fetchedAt": "2026-12-09T20:00:43.032Z"
+    "fetchedAt": "2026-12-10T21:59:22.442Z"
   },
   "Zackriya-Solutions/meetily": {
-    "stars": 33398,
+    "stars": 33417,
     "pushedAt": "2026-12-08T09:38:20Z",
     "archived": false,
     "latestRelease": {
@@ -212,22 +212,22 @@
       "url": "https://github.com/Zackriya-Solutions/meetily/releases/tag/v0.5.0",
       "publishedAt": "2026-11-14T13:53:36Z"
     },
-    "fetchedAt": "2026-12-09T20:00:43.032Z"
+    "fetchedAt": "2026-12-10T21:59:22.442Z"
   },
   "anomalyco/opencode": {
-    "stars": 232038,
-    "pushedAt": "2026-12-09T20:00:08Z",
+    "stars": 232305,
+    "pushedAt": "2026-12-10T21:57:12Z",
     "archived": false,
     "latestRelease": {
-      "tagName": "v2.5.0",
-      "name": "v2.5.0",
-      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.5.0",
-      "publishedAt": "2026-12-09T05:18:41Z"
+      "tagName": "v2.5.1",
+      "name": "v2.5.1",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.5.1",
+      "publishedAt": "2026-12-09T20:39:51Z"
     },
-    "fetchedAt": "2026-12-09T20:00:43.032Z"
+    "fetchedAt": "2026-12-10T21:59:22.442Z"
   },
   "argosopentech/argos-translate": {
-    "stars": 6722,
+    "stars": 6723,
     "pushedAt": "2026-11-28T14:49:35Z",
     "archived": false,
     "latestRelease": {
@@ -236,10 +236,10 @@
       "url": "https://github.com/argosopentech/argos-translate/releases/tag/v1.4.0",
       "publishedAt": "2021-08-24T13:12:37Z"
     },
-    "fetchedAt": "2026-12-09T20:00:43.032Z"
+    "fetchedAt": "2026-12-10T21:59:22.442Z"
   },
   "browser-use/browser-use": {
-    "stars": 123132,
+    "stars": 123198,
     "pushedAt": "2026-12-09T15:50:25Z",
     "archived": false,
     "latestRelease": {
@@ -248,11 +248,11 @@
       "url": "https://github.com/browser-use/browser-use/releases/tag/1.0.12",
       "publishedAt": "2026-12-08T21:30:45Z"
     },
-    "fetchedAt": "2026-12-09T20:00:43.032Z"
+    "fetchedAt": "2026-12-10T21:59:22.442Z"
   },
   "chatwoot/chatwoot": {
-    "stars": 41227,
-    "pushedAt": "2026-12-09T16:02:21Z",
+    "stars": 41256,
+    "pushedAt": "2026-12-10T17:33:37Z",
     "archived": false,
     "latestRelease": {
       "tagName": "v4.20.3",
@@ -260,11 +260,11 @@
       "url": "https://github.com/chatwoot/chatwoot/releases/tag/v4.20.3",
       "publishedAt": "2026-12-02T08:34:11Z"
     },
-    "fetchedAt": "2026-12-09T20:00:43.032Z"
+    "fetchedAt": "2026-12-10T21:59:22.442Z"
   },
   "cline/cline": {
-    "stars": 72149,
-    "pushedAt": "2026-12-09T18:50:33Z",
+    "stars": 72169,
+    "pushedAt": "2026-12-10T18:17:29Z",
     "archived": false,
     "latestRelease": {
       "tagName": "v4.1.28",
@@ -272,10 +272,10 @@
       "url": "https://github.com/cline/cline/releases/tag/v4.1.28",
       "publishedAt": "2026-11-26T09:57:49Z"
     },
-    "fetchedAt": "2026-12-09T20:00:43.032Z"
+    "fetchedAt": "2026-12-10T21:59:22.442Z"
   },
   "continuedev/continue": {
-    "stars": 36643,
+    "stars": 36651,
     "pushedAt": "2026-12-09T10:05:43Z",
     "archived": false,
     "latestRelease": {
@@ -284,11 +284,11 @@
       "url": "https://github.com/continuedev/continue/releases/tag/v2.0.0-vscode",
       "publishedAt": "2026-06-19T00:24:01Z"
     },
-    "fetchedAt": "2026-12-09T20:00:43.032Z"
+    "fetchedAt": "2026-12-10T21:59:22.442Z"
   },
   "coollabsio/coolify": {
-    "stars": 68108,
-    "pushedAt": "2026-12-09T14:13:51Z",
+    "stars": 68147,
+    "pushedAt": "2026-12-09T23:07:55Z",
     "archived": false,
     "latestRelease": {
       "tagName": "v4.7.10",
@@ -296,23 +296,23 @@
       "url": "https://github.com/coollabsio/coolify/releases/tag/v4.7.10",
       "publishedAt": "2026-11-28T17:04:48Z"
     },
-    "fetchedAt": "2026-12-09T20:00:43.032Z"
+    "fetchedAt": "2026-12-10T21:59:22.442Z"
   },
   "docling-project/docling": {
-    "stars": 71731,
-    "pushedAt": "2026-12-09T14:30:13Z",
+    "stars": 71805,
+    "pushedAt": "2026-12-10T16:23:52Z",
     "archived": false,
     "latestRelease": {
-      "tagName": "v2.157.0",
+      "tagName": "v2.158.0",
       "name": null,
-      "url": "https://github.com/docling-project/docling/releases/tag/v2.157.0",
-      "publishedAt": "2026-12-08T06:31:58Z"
+      "url": "https://github.com/docling-project/docling/releases/tag/v2.158.0",
+      "publishedAt": "2026-12-10T16:23:53Z"
     },
-    "fetchedAt": "2026-12-09T20:00:43.032Z"
+    "fetchedAt": "2026-12-10T21:59:22.442Z"
   },
   "excalidraw/excalidraw": {
-    "stars": 137168,
-    "pushedAt": "2026-12-09T19:59:53Z",
+    "stars": 137212,
+    "pushedAt": "2026-12-10T21:27:16Z",
     "archived": false,
     "latestRelease": {
       "tagName": "v0.18.1",
@@ -320,18 +320,18 @@
       "url": "https://github.com/excalidraw/excalidraw/releases/tag/v0.18.1",
       "publishedAt": "2026-04-21T08:43:20Z"
     },
-    "fetchedAt": "2026-12-09T20:00:43.032Z"
+    "fetchedAt": "2026-12-10T21:59:22.442Z"
   },
   "facebookresearch/audiocraft": {
-    "stars": 24013,
+    "stars": 24021,
     "pushedAt": "2026-03-03T21:50:32Z",
     "archived": false,
     "latestRelease": null,
-    "fetchedAt": "2026-12-09T20:00:43.032Z"
+    "fetchedAt": "2026-12-10T21:59:22.442Z"
   },
   "firecrawl/firecrawl": {
-    "stars": 218651,
-    "pushedAt": "2026-12-09T19:51:15Z",
+    "stars": 219002,
+    "pushedAt": "2026-12-10T20:56:45Z",
     "archived": false,
     "latestRelease": {
       "tagName": "v2.11.0",
@@ -339,11 +339,11 @@
       "url": "https://github.com/firecrawl/firecrawl/releases/tag/v2.11.0",
       "publishedAt": "2026-06-19T15:09:30Z"
     },
-    "fetchedAt": "2026-12-09T20:00:43.032Z"
+    "fetchedAt": "2026-12-10T21:59:22.442Z"
   },
   "getmaxun/maxun": {
-    "stars": 18645,
-    "pushedAt": "2026-12-09T18:18:28Z",
+    "stars": 18650,
+    "pushedAt": "2026-12-10T18:42:35Z",
     "archived": false,
     "latestRelease": {
       "tagName": "v0.1.1",
@@ -351,11 +351,11 @@
       "url": "https://github.com/getmaxun/maxun/releases/tag/v0.1.1",
       "publishedAt": "2026-11-26T21:18:23Z"
     },
-    "fetchedAt": "2026-12-09T20:00:43.032Z"
+    "fetchedAt": "2026-12-10T21:59:22.442Z"
   },
   "ggml-org/llama.cpp": {
-    "stars": 138402,
-    "pushedAt": "2026-12-09T19:56:21Z",
+    "stars": 138628,
+    "pushedAt": "2026-12-10T21:46:22Z",
     "archived": false,
     "latestRelease": {
       "tagName": "v1.1.1",
@@ -363,11 +363,11 @@
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1",
       "publishedAt": "2026-12-04T08:21:49Z"
     },
-    "fetchedAt": "2026-12-09T20:00:43.032Z"
+    "fetchedAt": "2026-12-10T21:59:22.442Z"
   },
   "ggml-org/whisper.cpp": {
-    "stars": 56064,
-    "pushedAt": "2026-12-08T05:29:34Z",
+    "stars": 56086,
+    "pushedAt": "2026-12-10T14:20:05Z",
     "archived": false,
     "latestRelease": {
       "tagName": "v1.9.6",
@@ -375,22 +375,22 @@
       "url": "https://github.com/ggml-org/whisper.cpp/releases/tag/v1.9.6",
       "publishedAt": "2026-11-23T17:51:11Z"
     },
-    "fetchedAt": "2026-12-09T20:00:43.032Z"
+    "fetchedAt": "2026-12-10T21:59:22.442Z"
   },
   "gitroomhq/postiz-app": {
-    "stars": 43416,
-    "pushedAt": "2026-12-09T12:41:59Z",
+    "stars": 43502,
+    "pushedAt": "2026-12-10T20:54:38Z",
     "archived": false,
     "latestRelease": {
-      "tagName": "v2.26.2",
-      "name": "v2.26.2: security update, upgrade now",
-      "url": "https://github.com/gitroomhq/postiz-app/releases/tag/v2.26.2",
-      "publishedAt": "2026-12-07T08:42:07Z"
+      "tagName": "v2.26.3",
+      "name": "v2.26.3: security update, upgrade now",
+      "url": "https://github.com/gitroomhq/postiz-app/releases/tag/v2.26.3",
+      "publishedAt": "2026-12-10T19:36:11Z"
     },
-    "fetchedAt": "2026-12-09T20:00:43.032Z"
+    "fetchedAt": "2026-12-10T21:59:22.442Z"
   },
   "harry0703/MoneyPrinterTurbo": {
-    "stars": 148547,
+    "stars": 148714,
     "pushedAt": "2026-12-09T10:10:07Z",
     "archived": false,
     "latestRelease": {
@@ -399,18 +399,18 @@
       "url": "https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.12",
       "publishedAt": "2026-12-08T05:33:03Z"
     },
-    "fetchedAt": "2026-12-09T20:00:43.032Z"
+    "fetchedAt": "2026-12-10T21:59:22.442Z"
   },
   "hexgrad/kokoro": {
-    "stars": 10705,
+    "stars": 10727,
     "pushedAt": "2025-08-06T22:28:53Z",
     "archived": false,
     "latestRelease": null,
-    "fetchedAt": "2026-12-09T20:00:43.032Z"
+    "fetchedAt": "2026-12-10T21:59:22.442Z"
   },
   "invoke-ai/InvokeAI": {
-    "stars": 29308,
-    "pushedAt": "2026-12-09T16:05:59Z",
+    "stars": 29317,
+    "pushedAt": "2026-12-10T21:55:07Z",
     "archived": false,
     "latestRelease": {
       "tagName": "v7.0.0",
@@ -418,10 +418,10 @@
       "url": "https://github.com/invoke-ai/InvokeAI/releases/tag/v7.0.0",
       "publishedAt": "2026-12-06T21:45:11Z"
     },
-    "fetchedAt": "2026-12-09T20:00:43.032Z"
+    "fetchedAt": "2026-12-10T21:59:22.442Z"
   },
   "janhq/jan": {
-    "stars": 46557,
+    "stars": 46586,
     "pushedAt": "2026-11-23T07:01:13Z",
     "archived": false,
     "latestRelease": {
@@ -430,10 +430,10 @@
       "url": "https://github.com/janhq/jan/releases/tag/v0.8.8",
       "publishedAt": "2026-10-28T03:31:54Z"
     },
-    "fetchedAt": "2026-12-09T20:00:43.032Z"
+    "fetchedAt": "2026-12-10T21:59:22.442Z"
   },
   "khoj-ai/khoj": {
-    "stars": 38405,
+    "stars": 38412,
     "pushedAt": "2026-08-02T01:55:40Z",
     "archived": false,
     "latestRelease": {
@@ -442,11 +442,11 @@
       "url": "https://github.com/khoj-ai/khoj/releases/tag/2.0.0-beta.28",
       "publishedAt": "2026-03-26T03:36:04Z"
     },
-    "fetchedAt": "2026-12-09T20:00:43.032Z"
+    "fetchedAt": "2026-12-10T21:59:22.442Z"
   },
   "langflow-ai/langflow": {
-    "stars": 157185,
-    "pushedAt": "2026-12-09T19:56:42Z",
+    "stars": 157214,
+    "pushedAt": "2026-12-10T20:54:11Z",
     "archived": false,
     "latestRelease": {
       "tagName": "v1.14.0",
@@ -454,23 +454,23 @@
       "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.14.0",
       "publishedAt": "2026-12-08T23:48:04Z"
     },
-    "fetchedAt": "2026-12-09T20:00:43.032Z"
+    "fetchedAt": "2026-12-10T21:59:22.442Z"
   },
   "langfuse/langfuse": {
-    "stars": 38415,
-    "pushedAt": "2026-12-09T19:58:26Z",
+    "stars": 38472,
+    "pushedAt": "2026-12-10T20:58:11Z",
     "archived": false,
     "latestRelease": {
-      "tagName": "v4.95.0",
-      "name": "v4.95.0",
-      "url": "https://github.com/langfuse/langfuse/releases/tag/v4.95.0",
-      "publishedAt": "2026-12-08T16:00:34Z"
+      "tagName": "v4.97.0",
+      "name": "v4.97.0",
+      "url": "https://github.com/langfuse/langfuse/releases/tag/v4.97.0",
+      "publishedAt": "2026-12-10T15:03:32Z"
     },
-    "fetchedAt": "2026-12-09T20:00:43.032Z"
+    "fetchedAt": "2026-12-10T21:59:22.442Z"
   },
   "langgenius/dify": {
-    "stars": 162736,
-    "pushedAt": "2026-12-09T19:29:51Z",
+    "stars": 162792,
+    "pushedAt": "2026-12-10T13:03:40Z",
     "archived": false,
     "latestRelease": {
       "tagName": "1.20.0",
@@ -478,10 +478,10 @@
       "url": "https://github.com/langgenius/dify/releases/tag/1.20.0",
       "publishedAt": "2026-11-18T09:55:28Z"
     },
-    "fetchedAt": "2026-12-09T20:00:43.032Z"
+    "fetchedAt": "2026-12-10T21:59:22.442Z"
   },
   "lllyasviel/Fooocus": {
-    "stars": 54087,
+    "stars": 54094,
     "pushedAt": "2025-12-01T19:17:07Z",
     "archived": false,
     "latestRelease": {
@@ -490,23 +490,23 @@
       "url": "https://github.com/lllyasviel/Fooocus/releases/tag/v2.5.5",
       "publishedAt": "2024-08-12T06:12:31Z"
     },
-    "fetchedAt": "2026-12-09T20:00:43.032Z"
+    "fetchedAt": "2026-12-10T21:59:22.442Z"
   },
   "lobehub/lobehub": {
-    "stars": 86567,
-    "pushedAt": "2026-12-09T19:38:01Z",
+    "stars": 86582,
+    "pushedAt": "2026-12-10T21:46:42Z",
     "archived": false,
     "latestRelease": {
-      "tagName": "v2.3.7",
-      "name": "🚀 Release v2.3.7",
-      "url": "https://github.com/lobehub/lobehub/releases/tag/v2.3.7",
-      "publishedAt": "2026-12-03T12:52:47Z"
+      "tagName": "v2.3.9",
+      "name": "🚀 Release v2.3.9",
+      "url": "https://github.com/lobehub/lobehub/releases/tag/v2.3.9",
+      "publishedAt": "2026-12-10T17:22:39Z"
     },
-    "fetchedAt": "2026-12-09T20:00:43.032Z"
+    "fetchedAt": "2026-12-10T21:59:22.442Z"
   },
   "logseq/logseq": {
-    "stars": 45838,
-    "pushedAt": "2026-12-09T19:59:16Z",
+    "stars": 45848,
+    "pushedAt": "2026-12-10T21:42:08Z",
     "archived": false,
     "latestRelease": {
       "tagName": "2.0.4",
@@ -514,11 +514,11 @@
       "url": "https://github.com/logseq/logseq/releases/tag/2.0.4",
       "publishedAt": "2026-12-04T15:04:03Z"
     },
-    "fetchedAt": "2026-12-09T20:00:43.032Z"
+    "fetchedAt": "2026-12-10T21:59:22.442Z"
   },
   "mudler/LocalAI": {
-    "stars": 50778,
-    "pushedAt": "2026-12-09T19:55:22Z",
+    "stars": 50798,
+    "pushedAt": "2026-12-10T21:42:38Z",
     "archived": false,
     "latestRelease": {
       "tagName": "v5.2.0",
@@ -526,29 +526,29 @@
       "url": "https://github.com/mudler/LocalAI/releases/tag/v5.2.0",
       "publishedAt": "2026-12-05T09:08:37Z"
     },
-    "fetchedAt": "2026-12-09T20:00:43.032Z"
+    "fetchedAt": "2026-12-10T21:59:22.442Z"
   },
   "myshell-ai/OpenVoice": {
-    "stars": 38410,
+    "stars": 38424,
     "pushedAt": "2025-04-19T16:00:00Z",
     "archived": false,
     "latestRelease": null,
-    "fetchedAt": "2026-12-09T20:00:43.032Z"
+    "fetchedAt": "2026-12-10T21:59:22.442Z"
   },
   "n8n-io/n8n": {
-    "stars": 213577,
-    "pushedAt": "2026-12-09T19:58:55Z",
+    "stars": 213744,
+    "pushedAt": "2026-12-10T21:42:36Z",
     "archived": false,
     "latestRelease": {
-      "tagName": "n8n@3.5.5",
-      "name": "n8n@3.5.5",
-      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.5.5",
-      "publishedAt": "2026-12-09T08:33:42Z"
+      "tagName": "n8n@3.5.6",
+      "name": "n8n@3.5.6",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.5.6",
+      "publishedAt": "2026-12-10T08:42:07Z"
     },
-    "fetchedAt": "2026-12-09T20:00:43.032Z"
+    "fetchedAt": "2026-12-10T21:59:22.442Z"
   },
   "nomic-ai/gpt4all": {
-    "stars": 77326,
+    "stars": 77327,
     "pushedAt": "2025-05-27T20:05:19Z",
     "archived": false,
     "latestRelease": {
@@ -557,11 +557,11 @@
       "url": "https://github.com/nomic-ai/gpt4all/releases/tag/v3.10.0",
       "publishedAt": "2025-02-25T00:41:39Z"
     },
-    "fetchedAt": "2026-12-09T20:00:43.032Z"
+    "fetchedAt": "2026-12-10T21:59:22.442Z"
   },
   "ollama/ollama": {
-    "stars": 189741,
-    "pushedAt": "2026-12-09T19:50:57Z",
+    "stars": 189859,
+    "pushedAt": "2026-12-10T21:52:47Z",
     "archived": false,
     "latestRelease": {
       "tagName": "v0.40.21",
@@ -569,11 +569,11 @@
       "url": "https://github.com/ollama/ollama/releases/tag/v0.40.21",
       "publishedAt": "2026-12-04T03:20:31Z"
     },
-    "fetchedAt": "2026-12-09T20:00:43.032Z"
+    "fetchedAt": "2026-12-10T21:59:22.442Z"
   },
   "onlook-dev/onlook": {
-    "stars": 28253,
-    "pushedAt": "2026-12-09T04:25:38Z",
+    "stars": 28269,
+    "pushedAt": "2026-12-10T21:56:33Z",
     "archived": false,
     "latestRelease": {
       "tagName": "v2.0.2",
@@ -581,11 +581,11 @@
       "url": "https://github.com/onlook-dev/onlook/releases/tag/v2.0.2",
       "publishedAt": "2026-11-19T16:47:05Z"
     },
-    "fetchedAt": "2026-12-09T20:00:43.032Z"
+    "fetchedAt": "2026-12-10T21:59:22.442Z"
   },
   "open-webui/open-webui": {
-    "stars": 160653,
-    "pushedAt": "2026-12-09T15:02:00Z",
+    "stars": 160751,
+    "pushedAt": "2026-12-10T19:24:25Z",
     "archived": false,
     "latestRelease": {
       "tagName": "v0.14.0",
@@ -593,10 +593,10 @@
       "url": "https://github.com/open-webui/open-webui/releases/tag/v0.14.0",
       "publishedAt": "2026-12-07T23:23:39Z"
     },
-    "fetchedAt": "2026-12-09T20:00:43.032Z"
+    "fetchedAt": "2026-12-10T21:59:22.442Z"
   },
   "openai/whisper": {
-    "stars": 114422,
+    "stars": 114486,
     "pushedAt": "2026-08-31T17:19:19Z",
     "archived": false,
     "latestRelease": {
@@ -605,23 +605,23 @@
       "url": "https://github.com/openai/whisper/releases/tag/v20250625",
       "publishedAt": "2025-06-26T01:06:09Z"
     },
-    "fetchedAt": "2026-12-09T20:00:43.032Z"
+    "fetchedAt": "2026-12-10T21:59:22.442Z"
   },
   "opendatalab/MinerU": {
-    "stars": 84960,
-    "pushedAt": "2026-12-09T18:24:39Z",
+    "stars": 85042,
+    "pushedAt": "2026-12-10T21:22:05Z",
     "archived": false,
     "latestRelease": {
-      "tagName": "mineru-4.4.1-released",
-      "name": "MinerU 4.4.1",
-      "url": "https://github.com/opendatalab/MinerU/releases/tag/mineru-4.4.1-released",
-      "publishedAt": "2026-12-09T09:33:43Z"
+      "tagName": "mineru-4.4.3-released",
+      "name": "MinerU 4.4.3",
+      "url": "https://github.com/opendatalab/MinerU/releases/tag/mineru-4.4.3-released",
+      "publishedAt": "2026-12-10T12:37:00Z"
     },
-    "fetchedAt": "2026-12-09T20:00:43.032Z"
+    "fetchedAt": "2026-12-10T21:59:22.442Z"
   },
   "outline/outline": {
-    "stars": 41509,
-    "pushedAt": "2026-12-09T06:56:06Z",
+    "stars": 41513,
+    "pushedAt": "2026-12-10T19:50:06Z",
     "archived": false,
     "latestRelease": {
       "tagName": "v1.13.0",
@@ -629,11 +629,11 @@
       "url": "https://github.com/outline/outline/releases/tag/v1.13.0",
       "publishedAt": "2026-11-15T15:56:39Z"
     },
-    "fetchedAt": "2026-12-09T20:00:43.032Z"
+    "fetchedAt": "2026-12-10T21:59:22.442Z"
   },
   "penpot/penpot": {
-    "stars": 63341,
-    "pushedAt": "2026-12-09T17:57:38Z",
+    "stars": 63379,
+    "pushedAt": "2026-12-10T21:43:57Z",
     "archived": false,
     "latestRelease": {
       "tagName": "2.20.0",
@@ -641,10 +641,10 @@
       "url": "https://github.com/penpot/penpot/releases/tag/2.20.0",
       "publishedAt": "2026-12-09T14:19:25Z"
     },
-    "fetchedAt": "2026-12-09T20:00:43.032Z"
+    "fetchedAt": "2026-12-10T21:59:22.442Z"
   },
   "remsky/Kokoro-FastAPI": {
-    "stars": 5780,
+    "stars": 5784,
     "pushedAt": "2026-12-01T04:49:16Z",
     "archived": false,
     "latestRelease": {
@@ -653,10 +653,10 @@
       "url": "https://github.com/remsky/Kokoro-FastAPI/releases/tag/v0.10.0",
       "publishedAt": "2026-11-08T07:11:55Z"
     },
-    "fetchedAt": "2026-12-09T20:00:43.032Z"
+    "fetchedAt": "2026-12-10T21:59:22.442Z"
   },
   "resemble-ai/chatterbox": {
-    "stars": 28620,
+    "stars": 28649,
     "pushedAt": "2026-11-04T18:48:12Z",
     "archived": false,
     "latestRelease": {
@@ -665,11 +665,11 @@
       "url": "https://github.com/resemble-ai/chatterbox/releases/tag/v0.1.2",
       "publishedAt": "2025-06-13T14:42:01Z"
     },
-    "fetchedAt": "2026-12-09T20:00:43.032Z"
+    "fetchedAt": "2026-12-10T21:59:22.442Z"
   },
   "screenpipe/screenpipe": {
-    "stars": 22721,
-    "pushedAt": "2026-12-09T19:26:33Z",
+    "stars": 22727,
+    "pushedAt": "2026-12-10T21:38:19Z",
     "archived": false,
     "latestRelease": {
       "tagName": "app-v2.7.210",
@@ -677,22 +677,22 @@
       "url": "https://github.com/screenpipe/screenpipe/releases/tag/app-v2.7.210",
       "publishedAt": "2026-12-09T18:14:10Z"
     },
-    "fetchedAt": "2026-12-09T20:00:43.032Z"
+    "fetchedAt": "2026-12-10T21:59:22.442Z"
   },
   "siyuan-note/siyuan": {
-    "stars": 47621,
-    "pushedAt": "2026-12-09T16:05:42Z",
+    "stars": 47636,
+    "pushedAt": "2026-12-10T17:08:24Z",
     "archived": false,
     "latestRelease": {
-      "tagName": "v3.8.12",
-      "name": "v3.8.12",
-      "url": "https://github.com/siyuan-note/siyuan/releases/tag/v3.8.12",
-      "publishedAt": "2026-11-24T06:56:52Z"
+      "tagName": "v3.9.0",
+      "name": "v3.9.0",
+      "url": "https://github.com/siyuan-note/siyuan/releases/tag/v3.9.0",
+      "publishedAt": "2026-12-10T02:52:48Z"
     },
-    "fetchedAt": "2026-12-09T20:00:43.032Z"
+    "fetchedAt": "2026-12-10T21:59:22.442Z"
   },
   "stackblitz-labs/bolt.diy": {
-    "stars": 20197,
+    "stars": 20206,
     "pushedAt": "2026-12-04T22:45:46Z",
     "archived": false,
     "latestRelease": {
@@ -701,10 +701,10 @@
       "url": "https://github.com/stackblitz-labs/bolt.diy/releases/tag/v1.0.3",
       "publishedAt": "2026-11-15T18:52:39Z"
     },
-    "fetchedAt": "2026-12-09T20:00:43.032Z"
+    "fetchedAt": "2026-12-10T21:59:22.442Z"
   },
   "unclecode/crawl4ai": {
-    "stars": 88693,
+    "stars": 88819,
     "pushedAt": "2026-11-30T11:27:36Z",
     "archived": false,
     "latestRelease": {
@@ -713,11 +713,11 @@
       "url": "https://github.com/unclecode/crawl4ai/releases/tag/v0.9.6",
       "publishedAt": "2026-11-20T09:46:52Z"
     },
-    "fetchedAt": "2026-12-09T20:00:43.032Z"
+    "fetchedAt": "2026-12-10T21:59:22.442Z"
   },
   "vllm-project/vllm": {
-    "stars": 98561,
-    "pushedAt": "2026-12-09T19:40:12Z",
+    "stars": 98620,
+    "pushedAt": "2026-12-10T21:37:35Z",
     "archived": false,
     "latestRelease": {
       "tagName": "v0.35.0",
@@ -725,10 +725,10 @@
       "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
       "publishedAt": "2026-12-08T11:07:57Z"
     },
-    "fetchedAt": "2026-12-09T20:00:43.032Z"
+    "fetchedAt": "2026-12-10T21:59:22.442Z"
   },
   "zylon-ai/private-gpt": {
-    "stars": 57670,
+    "stars": 57678,
     "pushedAt": "2026-12-08T10:20:54Z",
     "archived": false,
     "latestRelease": {
@@ -737,6 +737,6 @@
       "url": "https://github.com/zylon-ai/private-gpt/releases/tag/v1.0.1",
       "publishedAt": "2026-06-18T13:56:00Z"
     },
-    "fetchedAt": "2026-12-09T20:00:43.032Z"
+    "fetchedAt": "2026-12-10T21:59:22.442Z"
   }
 }
